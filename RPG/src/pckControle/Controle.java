@@ -5,7 +5,7 @@ import pckLuta.Luta;
 import pckNPC.Nox;
 import pckNPC.NPC;
 import pckNPC.Orc;
-import pckNPC.Mythnl; // Import do novo NPC
+import pckNPC.Mythnl;
 import pckPersonagem.*;
 import pckView.ViewTerminal;
 
@@ -469,7 +469,7 @@ public class Controle {
         } else if (opcao == 2) {
             view.mostrarTexto(Historia.entradaCastelo());
             view.pausar();
-            avancarParaCastelo(); // Continua a história em vez de finalizar
+            avancarParaCastelo();
         } else {
             view.mostrarTexto("Opção inválida.");
             tavaresEsconder();
@@ -488,10 +488,9 @@ public class Controle {
         mostrarStatusJogador();
         view.pausar();
         
-        avancarParaCastelo(); // Avança para o chefe final
+        avancarParaCastelo(); 
     }
 
-    // CONFRONTO COM O NOVO NPC OBRIGATÓRIO (MYTHNL)
     private void avancarParaCastelo() {
         view.limparTela();
         view.mostrarTitulo("O CONFRONTO FINAL");
